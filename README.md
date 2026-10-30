@@ -10,6 +10,10 @@ Aplicación web estática para transcribir archivos locales de audio y vídeo di
 - Transcribe localmente con Whisper en el navegador
 - Permite descargar el resultado en `txt`, `srt` y `vtt`
 
+## Privacidad
+
+Los archivos de audio y vídeo y las transcripciones no salen del navegador. La aplicación no recoge estadísticas de uso. Solo descarga lo que necesita para funcionar: los modelos Whisper desde Hugging Face y `ffmpeg.wasm` desde jsDelivr, la primera vez que hacen falta. Las transcripciones guardadas se quedan en el almacenamiento local del navegador.
+
 ## Stack
 
 - React + TypeScript + Vite
@@ -37,3 +41,7 @@ La configuración usa `base: './'` en [vite.config.ts](/home/jjdeharo/Documentos
 - El rendimiento depende bastante del equipo del usuario.
 - Los vídeos largos pueden tardar bastante porque todo el proceso se hace en cliente.
 - La compatibilidad real de formatos depende del navegador y de los códecs que soporte.
+
+## Decisiones de diseño
+
+Las decisiones de arquitectura están en [`docs/adr/`](docs/adr/).
