@@ -2107,7 +2107,7 @@ function App() {
       <footer className="app-footer">
         <p>
           ©{' '}
-          <a href="https://bilateria.org" rel="noreferrer" target="_blank">
+          <a href="https://jjdeharo.github.io/" rel="noreferrer" target="_blank">
             Juan José de Haro
           </a>
           {' '}· v{APP_VERSION}
